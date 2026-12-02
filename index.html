@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#181713" />
+    <meta
+      name="description"
+      content="Explora los reinos, las arenas y las leyendas del universo Mortal Kombat en este atlas fan-made de Braian Venche."
+    />
+    <title>Atlas de los Reinos | Mortal Kombat</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a
+        class="brand"
+        href="#inicio"
+        aria-label="Mortal Kombat: Atlas de los Reinos, inicio"
+        ><span class="brand-mark">MK</span
+        ><span>MORTAL KOMBAT<small>ATLAS DE LOS REINOS</small></span></a
+      >
+      <nav aria-label="Navegación principal">
+        <a href="#mapa">EL MAPA</a><a href="#guerreros">GUERREROS</a
+        ><a href="#cronica">CRÓNICA</a>
+      </nav>
+      <a class="explore-link" href="#mapa"
+        >EXPLORAR <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main>
+      <section class="hero" id="inicio">
+        <span class="seal" aria-hidden="true">龍</span>
+        <div class="hero-copy">
+          <div class="eyebrow">ARCHIVO INTERDIMENSIONAL · VOL. 01</div>
+          <h1>EL DESTINO<br />DE LOS <em>REINOS</em></h1>
+          <p>
+            Más allá del portal, cada reino guarda una historia.<br
+              class="desktop-break"
+            />
+            Cada arena, una batalla que cambió el universo.
+          </p>
+          <a href="#mapa" class="discover-button"
+            ><span aria-hidden="true">◉</span> DESCUBRIR LOS REINOS
+            <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="hero-note">
+          <span>EST. EN LA ERA DEL TORNEO</span><span class="note-line"></span
+          ><span>3 REINOS · UN DESTINO</span>
+        </div>
+        <div class="hero-index">01 <span>/</span> 04</div>
+      </section>
+      <div class="ticker" aria-label="Lema del atlas">
+        <span>EL TORNEO DECIDE TODO</span><b aria-hidden="true">✳</b
+        ><span>SEIS REINOS CONOCIDOS</span><b aria-hidden="true">✳</b
+        ><span>UNA SOLA VICTORIA</span><b aria-hidden="true">✳</b
+        ><span>EL TORNEO DECIDE TODO</span>
+      </div>
+      <section class="atlas-section" id="mapa">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark-eyebrow">CARTOGRAFÍA INTERDIMENSIONAL</div>
+            <h2>Territorios <em>en disputa</em></h2>
+          </div>
+          <p>
+            Un mapa de lugares donde el honor, la ambición<br
+              class="desktop-break"
+            />
+            y la supervivencia se encuentran.
+          </p>
+        </div>
+        <div class="atlas-controls">
+          <div
+            class="realm-tabs"
+            role="group"
+            aria-label="Filtrar por reino"
+            id="realm-tabs"
+          ></div>
+          <label class="search-field"
+            ><span aria-hidden="true">⌕</span
+            ><span class="sr-only">Buscar lugar</span
+            ><input
+              id="search"
+              type="search"
+              placeholder="Buscar territorio"
+              autocomplete="off"
+          /></label>
+        </div>
+        <div class="places-grid" id="places" aria-live="polite"></div>
+        <p class="no-results" id="empty" hidden>
+          No hay territorios que coincidan. Prueba otra búsqueda.
+        </p>
+      </section>
+      <section class="fighter-section" id="guerreros">
+        <div class="fighter-heading">
+          <div>
+            <div class="eyebrow">ROSTRO DEL DESTINO</div>
+            <h2>Los guerreros<br />de <em>la leyenda</em></h2>
+          </div>
+          <p>
+            Héroes, rivales y leyendas. Sus nombres<br class="desktop-break" />
+            resuenan en todos los reinos.
+          </p>
+        </div>
+        <div class="fighter-grid" id="fighters"></div>
+        <a href="#cronica" class="fighter-more"
+          >CONOCE SU HISTORIA <span aria-hidden="true">↗</span></a
+        >
+      </section>
+      <section class="chronicle-section" id="cronica">
+        <div class="chronicle-art">
+          <div class="chronicle-ring">MK</div>
+          <span class="chronicle-coordinate">9.07° N / 48.52° E</span>
+        </div>
+        <div class="chronicle-copy">
+          <div class="eyebrow dark-eyebrow">LA CRÓNICA DEL TORNEO</div>
+          <h2>
+            Cuando los reinos<br />se enfrentan,
+            <em>todo<br />está en juego.</em>
+          </h2>
+          <p>
+            Una vez cada generación, los mejores guerreros se reúnen para
+            decidir el destino de sus mundos. Si Outworld vence diez torneos
+            consecutivos, podrá conquistar el Reino de la Tierra.
+          </p>
+          <p>
+            Un torneo. Diez victorias. El equilibrio entre dimensiones pende de
+            un hilo.
+          </p>
+          <a href="#mapa" class="chronicle-link"
+            >RECORRE LOS LUGARES <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand footer-brand" href="#inicio"
+        ><span class="brand-mark">MK</span
+        ><span>MORTAL KOMBAT<small>ATLAS DE LOS REINOS</small></span></a
+      >
+      <p>
+        Un homenaje hecho por fans. No oficial ni afiliado a los titulares de la
+        franquicia.
+      </p>
+      <span class="copyright">© Braian Venche 2026 · Proyecto fan-made</span>
+    </footer>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <button class="detail-close" type="button" aria-label="Cerrar detalles">
+        ×
+      </button>
+      <div class="detail-visual">
+        <span id="detail-meta"></span><b id="detail-number"></b>
+      </div>
+      <div class="detail-copy">
+        <div class="eyebrow dark-eyebrow">REGISTRO DEL ATLAS</div>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description"></p>
+        <h3>CRÓNICA DEL LUGAR</h3>
+        <p id="detail-lore"></p>
+        <h3>GUERREROS VINCULADOS</h3>
+        <div class="fighter-tags" id="detail-fighters"></div>
+        <button class="detail-dismiss" type="button">
+          VOLVER AL ATLAS <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>
